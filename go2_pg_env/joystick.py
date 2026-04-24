@@ -552,6 +552,8 @@ class Joystick(go2_base.Go2Env):
     def _student_stage2_sampling_profile(self, current_command: jax.Array) -> tuple[jax.Array, jax.Array, jax.Array]:
         """Homework seam for stage_2 command sampling.
 
+        TEST SAVE IN JOYSTICK
+
         TODO(student): keep stage_1 as the fixed forward-only baseline, and use
         stage_2 to expand the command distribution beyond `{stand, +vx}`.
 

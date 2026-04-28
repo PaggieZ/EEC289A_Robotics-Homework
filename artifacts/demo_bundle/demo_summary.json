@@ -1,0 +1,60 @@
+{
+  "video_path": "/content/go2_course_repo/artifacts/demo_bundle/demo.mp4",
+  "rollout_npz": "/content/go2_course_repo/artifacts/demo_bundle/rollout_public_eval.npz",
+  "num_steps_simulated": 1125,
+  "terminated_early": false,
+  "done_step": null,
+  "x_distance_m": -1.205567479133606,
+  "y_offset_m": -0.10931706428527832,
+  "final_base_height_m": 0.3414064943790436,
+  "mean_command_vx": 0.0555555559694767,
+  "mean_measured_vx": 0.05268366262316704,
+  "mean_abs_yaw_error": 0.055530428886413574,
+  "demo_segments": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.2,
+      0.0,
+      0.0
+    ],
+    [
+      0.4,
+      0.0,
+      0.0
+    ],
+    [
+      0.6,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -0.1,
+      0.0,
+      0.0
+    ],
+    [
+      -0.2,
+      0.0,
+      0.0
+    ],
+    [
+      -0.4,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ]
+}

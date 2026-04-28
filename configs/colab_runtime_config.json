@@ -64,23 +64,23 @@
   },
   "stage_2": {
     "name": "stage_2",
-    "num_timesteps": 5000000,
+    "num_timesteps": 20000000,
     "command_range": {
       "min": [
-        0.0,
-        0.0,
-        0.0
+        -0.6,
+        -0.2,
+        -0.6
       ],
       "max": [
-        1.0,
-        0.0,
-        0.0
+        0.6,
+        0.2,
+        0.6
       ]
     },
     "command_keep_prob": [
       1.0,
-      0.0,
-      0.0
+      0.35,
+      0.35
     ],
     "student_stage2_goal": {
       "command_range": {
@@ -102,8 +102,12 @@
       ]
     },
     "reward_scales": {
+      "tracking_ang_vel": 0.8,
       "action_rate": -0.03,
-      "energy": -0.002
+      "energy": -0.002,
+      "feet_slip": -0.2,
+      "orientation": -8.0,
+      "tracking_lin_vel": 2.0
     },
     "restore_previous_stage_checkpoint": true
   },
@@ -131,7 +135,22 @@
         0.0
       ],
       [
-        0.3,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.1,
+        0.0,
+        0.0
+      ],
+      [
+        -0.2,
+        0.0,
+        0.0
+      ],
+      [
+        -0.4,
         0.0,
         0.0
       ],

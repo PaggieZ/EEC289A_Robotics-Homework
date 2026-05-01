@@ -1,0 +1,56 @@
+{
+  "homework_name": "Homework: Sim-to-Real Quadruped Locomotion with MuJoCo Playground",
+  "robot": "Go2",
+  "environment_name": "Go2JoystickFlatTerrain",
+  "num_steps": 6000,
+  "num_episodes": 4,
+  "metrics": {
+    "velocity_tracking_error": 0.03587121516466141,
+    "yaw_tracking_error": 0.05730047449469566,
+    "fall_rate": 0.0,
+    "energy_proxy": 13.69112777709961,
+    "foot_slip_proxy": 0.0950612798333168
+  },
+  "normalized_scores": {
+    "velocity_tracking_error": 1.0,
+    "yaw_tracking_error": 1.0,
+    "fall_rate": 1.0,
+    "energy_proxy": 0.8221522569656372,
+    "foot_slip_proxy": 0.5829928898149066
+  },
+  "course_composite_score": 0.9316221275263362,
+  "per_episode_summary": [
+    {
+      "episode_id": 0,
+      "episode_label": "forward_only",
+      "num_steps": 1500,
+      "velocity_tracking_error": 0.03372564539313316,
+      "yaw_tracking_error": 0.050023823976516724,
+      "fell": false
+    },
+    {
+      "episode_id": 1,
+      "episode_label": "lateral_only",
+      "num_steps": 1500,
+      "velocity_tracking_error": 0.04591163247823715,
+      "yaw_tracking_error": 0.053329743444919586,
+      "fell": false
+    },
+    {
+      "episode_id": 2,
+      "episode_label": "yaw_only",
+      "num_steps": 1500,
+      "velocity_tracking_error": 0.027853714302182198,
+      "yaw_tracking_error": 0.07322150468826294,
+      "fell": false
+    },
+    {
+      "episode_id": 3,
+      "episode_label": "combined",
+      "num_steps": 1500,
+      "velocity_tracking_error": 0.035993870347738266,
+      "yaw_tracking_error": 0.0526268407702446,
+      "fell": false
+    }
+  ]
+}

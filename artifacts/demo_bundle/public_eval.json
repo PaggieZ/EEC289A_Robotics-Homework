@@ -1,0 +1,83 @@
+{
+  "homework_name": "Homework: Sim-to-Real Quadruped Locomotion with MuJoCo Playground",
+  "robot": "Go2",
+  "environment_name": "Go2JoystickFlatTerrain",
+  "stage_name": "stage_2",
+  "checkpoint_dir": "/content/go2_course_repo/artifacts/run_baseline/best_checkpoint",
+  "num_steps": 1125,
+  "metrics": {
+    "velocity_tracking_error": 0.04572482407093048,
+    "yaw_tracking_error": 0.055530428886413574,
+    "fall_rate": 0.0,
+    "energy_proxy": 28.241384506225586,
+    "foot_slip_proxy": 0.2137807160615921
+  },
+  "normalized_scores": {
+    "velocity_tracking_error": 1.0,
+    "yaw_tracking_error": 1.0,
+    "fall_rate": 1.0,
+    "energy_proxy": 0.36745673418045044,
+    "foot_slip_proxy": 0.0
+  },
+  "course_composite_score": 0.8051185101270676,
+  "rollout_summary": {
+    "video_path": "/content/go2_course_repo/artifacts/demo_bundle/demo.mp4",
+    "rollout_npz": "/content/go2_course_repo/artifacts/demo_bundle/rollout_public_eval.npz",
+    "num_steps_simulated": 1125,
+    "terminated_early": false,
+    "done_step": null,
+    "x_distance_m": -1.205567479133606,
+    "y_offset_m": -0.10931706428527832,
+    "final_base_height_m": 0.3414064943790436,
+    "mean_command_vx": 0.0555555559694767,
+    "mean_measured_vx": 0.05268366262316704,
+    "mean_abs_yaw_error": 0.055530428886413574,
+    "demo_segments": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.2,
+        0.0,
+        0.0
+      ],
+      [
+        0.4,
+        0.0,
+        0.0
+      ],
+      [
+        0.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.1,
+        0.0,
+        0.0
+      ],
+      [
+        -0.2,
+        0.0,
+        0.0
+      ],
+      [
+        -0.4,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  }
+}

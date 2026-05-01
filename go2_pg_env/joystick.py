@@ -66,12 +66,12 @@ def default_config() -> config_dict.ConfigDict:
         reward_config=config_dict.create(
             scales=config_dict.create(
                 # Task terms
-                tracking_lin_vel=1.0,
-                tracking_ang_vel=0.5,
+                tracking_lin_vel=2.0,
+                tracking_ang_vel=0.8,
                 # Stability terms
                 lin_vel_z=-0.5,
                 ang_vel_xy=-0.05,
-                orientation=-5.0,
+                orientation=-8.0,
                 dof_pos_limits=-1.0,
                 pose=0.5,
                 termination=-1.0,
@@ -83,10 +83,10 @@ def default_config() -> config_dict.ConfigDict:
                 # Foot-behavior terms
                 feet_clearance=-2.0,
                 feet_height=-0.2,
-                feet_slip=-0.1,
+                feet_slip=-0.2,
                 feet_air_time=0.1,
             ),
-            tracking_sigma=0.25,
+            tracking_sigma=0.1,
             max_foot_height=0.1,
         ),
         pert_config=config_dict.create(
@@ -567,8 +567,8 @@ class Joystick(go2_base.Go2Env):
         2. widen the stage_2 sampling range toward `self._student_stage2_goal_*`
         3. increase the probability of non-zero `vy` and `yaw_rate` commands
         """
-        del current_command
-        return self._cmd_min, self._cmd_max, self._cmd_b
+        #del current_command
+        return self._student_stage2_goal_min, self._student_stage2_goal_max, self._student_stage2_goal_b
 
     def sample_command(self, rng: jax.Array, current_command: jax.Array) -> jax.Array:
         rng, y_rng, w_rng, z_rng = jax.random.split(rng, 4)
